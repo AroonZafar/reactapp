@@ -1,0 +1,76 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f9fafb 0%, #fff5f0 100%);
+  color: #0f172a;
+}
+
+.app-layout {
+  display: flex;
+  flex: 1;
+}
+
+.app-sidebar {
+  display: none;
+  width: 16rem;
+  border-right: 1px solid #ffdbcc;
+}
+
+@media (min-width: 768px) {
+  .app-sidebar {
+    display: block;
+  }
+}
+
+.app-main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-container {
+    background: linear-gradient(135deg, #0f172a 0%, #1a1a2a 100%);
+    color: #f3f4f6;
+  }
+
+  .app-sidebar {
+    border-right-color: #334155;
+  }
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #ff6b35aa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
